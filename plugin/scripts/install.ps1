@@ -4,6 +4,7 @@ param([string]$VaultPath)
 if (-not $VaultPath) {
     $VaultPath = Read-Host "Full path to her Obsidian vault (e.g. C:\Users\Name\Documents\Vault)"
 }
+$VaultPath = $VaultPath.TrimEnd('\')
 if (-not (Test-Path $VaultPath)) {
     Write-Host "Vault path not found: $VaultPath" -ForegroundColor Red
     exit 1

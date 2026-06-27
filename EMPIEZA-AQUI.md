@@ -75,8 +75,8 @@ Git ayuda a que todo se mantenga actualizado solo.
 
    Si te muestra un número (por ejemplo `2.x.x`), ¡quedó! 🎉
 
-   > ¿Salió un mensajito raro tipo "Get an app to open this claude link"? Ciérralo y vuelve a
-   > correr el comando del punto 3. Si sigue, es porque faltó el Paso 2 (Git) — instálalo y repite.
+   > ¿Salió un mensajito raro tipo "Get an app to open this claude link"? Ciérralo, abre una
+   > ventana nueva de PowerShell y vuelve a correr el comando del punto 3.
 
 ### Inicia sesión con tu cuenta de Claude
 

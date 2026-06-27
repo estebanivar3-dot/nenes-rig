@@ -1,0 +1,15 @@
+{
+  "name": "nenes",
+  "owner": { "name": "Esteban" },
+  "metadata": {
+    "description": "Nenes Rig — shared memory + helper skills for her Claude",
+    "repository": "https://github.com/estebanivar3-dot/nenes-rig"
+  },
+  "plugins": [
+    {
+      "name": "nenes-rig",
+      "description": "Auto-loads shared memory each session, plus /checkpoint, /ss, /conventions, /troubleshoot",
+      "source": "./plugin"
+    }
+  ]
+}

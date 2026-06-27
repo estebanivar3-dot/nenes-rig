@@ -1,0 +1,9 @@
+{
+  "name": "nenes-rig",
+  "displayName": "Nenes Rig",
+  "version": "0.1.0",
+  "description": "Loads shared memory at session start; helper skills for the Obsidian vault.",
+  "author": { "name": "Esteban" },
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json"
+}

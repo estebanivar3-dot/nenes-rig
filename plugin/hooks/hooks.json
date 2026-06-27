@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -File \"${CLAUDE_PLUGIN_ROOT}/scripts/loader.ps1\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
